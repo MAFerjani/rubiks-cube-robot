@@ -1,0 +1,14 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Python (host/)
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Generated solver lookup tables (built on first run, ~3 MB)
+host/rubik/solver/tables/
+
+# macOS
+.DS_Store
